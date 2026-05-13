@@ -1,10 +1,13 @@
-# This repository adheres to the publiccode.yml standard by including this 
+# This repository adheres to the publiccode.yml standard by including this
 # metadata file that makes public software easily discoverable.
-# More info at https://github.com/italia/publiccode.yml
+# More info at https://github.com/publiccodeyml/publiccode.yml
 
-publiccodeYmlVersion: '0.2'
+publiccodeYmlVersion: '0'
 name: VIMP
 url: 'https://github.com/ComuneDiGenova/vetrinaimprese'
+organisation:
+  name: Comune di Genova
+  uri: 'urn:x-italian-pa:c_d969'
 landingURL: 'https://vetrinaimprese.comune.genova.it/vimp/home'
 releaseDate: '2020-09-09'
 softwareVersion: 1.0.68
@@ -25,38 +28,25 @@ legal:
   license: GPL-3.0-or-later
 intendedAudience:
   countries:
-    - it
-    - us
+    - IT
+    - US
 localisation:
   localisationReady: true
   availableLanguages:
     - it
     - en
-it:
-  countryExtensionVersion: "0.2"
-  riuso:
-    codiceIPA: c_d969
-  piattaforme:
-    spid: true
-  riuso:
-    codiceIPA: c_d969
-  conforme:
-    lineeGuidaDesign: true
-    gdpr: true
-    misureMinimeSicurezza: true
 description:
   it:
-    genericName: 'Vetrina Imprese '
     shortDescription: Vetrina delle imprese del Comune di Genova
     longDescription: >
-      L’asse 1 "Agenda Digitale Metropolitano" del Piano Operativo della Città
+      L'asse 1 "Agenda Digitale Metropolitano" del Piano Operativo della Città
       di Genova (PON Metro Genova) ha svolto rilevanti interventi per avanzare
-      l’intero processo di produzione di servizi a cittadini e imprese presenti
+      l'intero processo di produzione di servizi a cittadini e imprese presenti
       sul territorio, tra le quali ritroviamo lo sviluppo della piattaforma
       "Vetrina impresa" volta a garantire funzionalità legate alle tematiche del
-      lavoro, con particolare riguardo agli ambiti dell’innovazione tecnologica,
-      dell’industria creativa, dello sviluppo turistico culturale del
-      territorio, della promozione dell’occupazione, dell’internalizzazione del
+      lavoro, con particolare riguardo agli ambiti dell'innovazione tecnologica,
+      dell'industria creativa, dello sviluppo turistico culturale del
+      territorio, della promozione dell'occupazione, dell'internalizzazione del
       mondo del lavoro, dello sviluppo di nuove professionalità e nuovi mercati.
       Il sistema permette, alle imprese accreditate, di inserire informazioni
       volte a pubblicizzare le proprie attività ed eventi di particolare
@@ -65,9 +55,9 @@ description:
       modalità di accesso di imprese, professionisti alle pratiche, ai servizi,
       ai sistemi, favorire la condivisione dei dati tra i vari stakeholder,
       ridurre i tempi e semplificare le modalità di espletamento delle varie
-      attività al fine di incrementare la qualità, l’efficienza e l’efficacia
+      attività al fine di incrementare la qualità, l'efficienza e l'efficacia
       del servizio erogato creando un ambiente sempre più favorevole allo
-      sviluppo e alla rapida realizzazione di un’idea imprenditoriale con
+      sviluppo e alla rapida realizzazione di un'idea imprenditoriale con
       evidenti ricadute sul tessuto economico e produttivi, in particolare per
       le più piccole, giovani i in fase di start-up Il sistema è stata
       realizzato dall'impresa [Interlogic S.r.l.](http://www.pro-logic.it/).
